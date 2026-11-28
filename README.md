@@ -40,6 +40,10 @@ I'm new to hardware, so I took reference from existing open-source designs and l
 
 <img width="1293" height="824" alt="image" src="https://github.com/user-attachments/assets/a7b302bd-0f5c-4f4f-8e11-9ac6f385abee" />
 
+### RENDER 
+<img width="1372" height="910" alt="Screenshot 2026-11-25 205829" src="https://github.com/user-attachments/assets/0b50c610-ca44-4124-b983-0e973809a40b" />
+
+
 ---
 
 ## Bill of Materials
